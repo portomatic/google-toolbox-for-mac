@@ -42,7 +42,7 @@ on:
 
 jobs:
   macOS:
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     strategy:
       fail-fast: false
       matrix:
@@ -57,7 +57,7 @@ jobs:
             -configuration ${{ matrix.MODE }} \
             build test
   iOS:
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     strategy:
       fail-fast: false
       matrix:
